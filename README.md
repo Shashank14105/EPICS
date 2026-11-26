@@ -1,8 +1,12 @@
-# RoadGuard Lite — Backend Starter
+# RoadGuard Lite 
 
+# Guys yeh dhyan se dekhlo
 Backend-only FastAPI + YOLO11 starter.
 
-## Structure
+# Dataset Link 
+https://www.kaggle.com/datasets/aliabdelmenam/rdd-2022?resource=download
+
+## and yeh bhi (Structure)
 - `app/`: FastAPI API, inference service, response schemas and prototype visual score.
 - `scripts/validate_dataset.py`: validates YOLO image/label pairing and class IDs.
 - `scripts/train.py`: trains a YOLO11n baseline.
@@ -26,14 +30,7 @@ Copy-Item .env.example .env
 python scripts/validate_dataset.py --data "I:\Small Work\RoadGuard_Lite\data\RDD_India_4Class"
 ```
 
-## Train (run on Colab/GPU with dataset accessible)
-```powershell
-python scripts/train.py --data "I:\Small Work\RoadGuard_Lite\data\RDD_India_4Class\data.yaml" --epochs 50 --imgsz 640 --batch 8 --device 0
-```
-
-Copy the resulting `best.pt` into `weights/best.pt`.
-
-## Start API
+## REST API (start krne ke liye )
 ```powershell
 uvicorn app.main:app --reload
 ```
